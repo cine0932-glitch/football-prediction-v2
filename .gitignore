@@ -1,0 +1,22 @@
+# Logs
+*.log
+api.log
+api_v2.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Temp
+.agents_tmp/
